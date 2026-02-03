@@ -1,0 +1,11 @@
+# Секретные ключи и конфиги
+.env
+.idea/
+node_modules/
+
+# Логи ошибок
+npm-debug.log*
+
+# Папки сборки
+dist/
+build/
